@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AlertCircle, CheckCircle2, Info, X } from 'lucide-react';
 import { soundEngine } from './audio/soundEngine';
 import { BottomDock } from './components/BottomDock';
@@ -524,6 +525,7 @@ export default function App() {
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#0B0F17]">
+      <Analytics />
       {/* Dedicated WebGL Mount Container */}
       <div ref={canvasMountRef} className="fixed inset-0 w-full h-full" />
 
